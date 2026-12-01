@@ -1,6 +1,6 @@
 ### David Rodas · [rumil.dev](https://rumil.dev)
 
-De la cocina al código. Construyo y opero el software de siete negocios reales en Guatemala: restaurantes, tours, hospedaje, una panadería y una tostaduría.
+De la cocina al código. Construyo y opero el software de siete negocios reales en Guatemala: restaurantes, tours, hospedaje, una panadería y café de especialidad.
 
 *From kitchen to code. I build and run the software behind seven real businesses in Guatemala.*
 
